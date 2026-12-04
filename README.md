@@ -100,7 +100,7 @@ B.KCL TABULATION
 ### B. KCL – Current measurements
 
 | S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 | Theoritical |100V |-1.48A |1.85A |0.56A |52.6A |
 | Practical |100V |1.58 A|1.05A |0.53 A|52.6A |
 
@@ -134,7 +134,7 @@ Substitute the observed values and verify that the total current entering the no
 
 ## RESULT
 
-<img width="1600" height="1028" alt="WhatsApp Image 2026-12-04 at 10 00 48 PM" src="https://github.com/user-attachments/assets/d5906a81-4c7e-4fda-87e0-9971145305d6" />
+<img width="1600" height="815" alt="WhatsApp Image 2026-12-04 at 10 05 24 PM" src="https://github.com/user-attachments/assets/2f090598-c6c6-4d64-bded-1b2a410b9877" />
 
 
 Thus, Kirchhoff's Voltage Law (KVL) and Kirchhoff's Current Law (KCL) were verified experimentally and through Proteus simulation for the given circuits.
