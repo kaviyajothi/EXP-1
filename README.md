@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | Kaviya Jothi J  | **Reg. No.:** | 26000078 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |04.12.2026 | **Batch / Section:** |26ODJ121 |
 
 ---
 
