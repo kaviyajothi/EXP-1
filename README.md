@@ -94,8 +94,8 @@ B.KCL TABULATION
 
 | S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |  |  |  | | |
-| Practical | | | | | |
+| Theoritical | 100 | 16.68 V| 27.8V |55.6V | 100.5|
+| Practical | 100| 16.7V| 27.8V| 55.6V| 100.1|
 
 ### B. KCL – Current measurements
 
