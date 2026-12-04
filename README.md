@@ -101,8 +101,8 @@ B.KCL TABULATION
 
 | S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |100V |-1.48A |1.85A |0.56A | |52.6A |
-| Practical |100V |1.58 |1.58 A|1.05A |0.53 A|52.6A |
+| Theoritical |100V ||-1.48A |1.85A |0.56A |52.6A |
+| Practical |100V ||1.58 A|1.05A |0.53 A|52.6A |
 
 ## CALCULATIONS
 
