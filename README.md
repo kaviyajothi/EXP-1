@@ -82,11 +82,11 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 ## OBSERVATION AND TABULATION
 A.KVL TABULATION 
 
-<img width="1600" height="918" alt="WhatsApp Image 2026-12-04 at 10 05 24 PM" src="https://github.com/user-attachments/assets/b2758747-4cac-41fc-a7db-a4176a396411" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-05 at 4 52 03 PM" src="https://github.com/user-attachments/assets/109ad6d1-fe72-45e6-b98c-12fc0d61d0e5" />
 
 B.KCL TABULATION
 
-<img width="1600" height="1006" alt="WhatsApp Image 2026-12-04 at 10 08 31 PM" src="https://github.com/user-attachments/assets/eac5ab49-9f8d-4f00-8395-78fa0c1817e5" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-05 at 4 52 24 PM" src="https://github.com/user-attachments/assets/c1c062fe-9f56-48cc-9a9c-87107c038c39" />
 
 
 
